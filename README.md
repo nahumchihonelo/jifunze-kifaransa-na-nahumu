@@ -1,1 +1,0 @@
-# jifunze-kifaransa-na-nahumu
